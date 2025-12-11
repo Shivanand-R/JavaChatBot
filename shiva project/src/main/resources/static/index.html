@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antigravity Chat</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/sockjs-client/1.6.1/sockjs.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/stomp.js/2.3.3/stomp.min.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Join Screen -->
+        <div id="username-page" class="glass-panel">
+            <h1 class="title">Join Chat</h1>
+            <form id="usernameForm" name="usernameForm">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Enter your name" autocomplete="off" class="glass-input" required />
+                </div>
+                <button type="submit" class="accent-btn">Start Chatting</button>
+            </form>
+        </div>
+
+        <!-- Chat Screen -->
+        <div id="chat-page" class="hidden">
+            <div class="chat-container glass-panel">
+                <div class="chat-header">
+                    <h2>Server Chat</h2>
+                    <div class="status-indicator online"></div>
+                </div>
+                <div class="chat-area" id="chat-area">
+                    <ul id="messageArea">
+                        <!-- Messages render here -->
+                    </ul>
+                </div>
+                <form id="messageForm" name="messageForm" class="input-area">
+                    <div class="input-group">
+                        <input type="text" id="message" placeholder="Type a message (e.g. 'date', 'time')..." autocomplete="off" class="glass-input-chat" />
+                        <button type="submit" class="send-btn">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
